@@ -260,7 +260,7 @@
         <p id="t-subtitle">SINOKOR vs HEUNG&nbsp;A</p>
       </div>
       <div class="top-meta">
-        <span class="date mono" id="t-date">1 Dec 2026</span>
+        <span class="date mono" id="t-date">3 Dec 2026</span>
       </div>
     </header>
   </div>
@@ -302,28 +302,28 @@ const TYPES = ['22GP','42GP','45GP','22RE','45RE','22UT','42UT','22PC','42PC'];
 
 const DATA = {
   SNKO_BKK: { carrier:'SINOKOR', port:'BKK', color:'sinokor',
-    stock:[1183,0,453,12,29,0,4,1,1],
-    mtReturn:[154,0,124,5,15,0,0,0,0],
-    bookThis:[343,0,143,8,15,0,0,0,0], bookNext:[517,0,254,5,21,0,0,0,0],
-    balance:[477,0,180,4,8,0,4,1,1],
-    condition:['Short','Short','Short','Short','Short','Short','Normal','Normal','Normal'] },
+    stock:[1079,0,464,9,33,0,4,1,1],
+    mtReturn:[188,0,89,4,15,0,0,0,1],
+    bookThis:[207,0,88,4,12,0,0,0,0], bookNext:[520,0,296,7,23,0,0,0,0],
+    balance:[540,0,169,2,13,0,4,1,2],
+    condition:['Tight','Short','Short','Short','Short','Short','Normal','Normal','Normal'] },
   HAL_BKK: { carrier:'HEUNG A', port:'BKK', color:'heunga',
-    stock:[1304,5,1396,32,41,0,0,0,0],
-    mtReturn:[145,0,165,2,10,0,0,0,0],
-    bookThis:[253,0,103,9,31,0,0,0,0], bookNext:[277,0,189,13,20,0,0,0,0],
-    balance:[919,5,1269,12,0,0,0,0,0],
+    stock:[1302,5,1392,28,45,0,0,0,0],
+    mtReturn:[159,0,178,4,4,0,0,0,0],
+    bookThis:[152,0,59,3,30,0,0,0,0], bookNext:[358,0,193,19,18,0,0,0,0],
+    balance:[951,5,1318,10,1,0,0,0,0],
     condition:['Normal','Normal','Surplus','Normal','Short','Short','Short','Short','Short'] },
   SNKO_LCH: { carrier:'SINOKOR', port:'LCH', color:'sinokor',
-    stock:[2096,2,1313,2,80,0,5,2,14],
-    mtReturn:[137,0,157,1,6,1,0,1,2],
-    bookThis:[362,0,252,0,19,0,0,1,0], bookNext:[351,0,311,0,20,0,0,0,0],
-    balance:[1580,2,907,3,47,1,5,2,16],
+    stock:[2060,2,1265,4,78,0,5,2,15],
+    mtReturn:[146,0,191,1,21,1,0,0,1],
+    bookThis:[175,0,151,0,19,0,0,0,2], bookNext:[399,0,385,0,25,0,0,0,0],
+    balance:[1692,2,920,5,55,1,5,2,14],
     condition:['Normal','Normal','Normal','Short','Tight','Normal','Normal','Normal','Normal'] },
   HAL_LCH: { carrier:'HEUNG A', port:'LCH', color:'heunga',
-    stock:[1692,2,1267,11,44,0,2,0,1],
-    mtReturn:[161,0,152,0,10,0,0,0,0],
-    bookThis:[368,0,134,1,31,0,0,0,0], bookNext:[229,0,222,1,15,0,2,0,0],
-    balance:[1313,2,1063,9,8,0,0,0,1],
+    stock:[1808,2,1277,9,49,0,2,0,1],
+    mtReturn:[152,0,212,0,10,0,0,0,0],
+    bookThis:[275,0,102,1,32,0,0,0,0], bookNext:[259,0,193,2,25,0,2,0,0],
+    balance:[1591,2,1194,6,2,0,0,0,1],
     condition:['Normal','Normal','Surplus','Short','Short','Short','Short','Short','Normal'] },
 };
 
@@ -345,23 +345,23 @@ const REEFER = {
     { year:2017, carrier:1, daikin:0, thermoking:0 },
   ], total:{ carrier:49, daikin:0, thermoking:0 } },
   HAL_BKK: { carrier:'HEUNG A', color:'heunga', rows:[
-    { year:2025, carrier:2, daikin:0, thermoking:1 },
-    { year:2023, carrier:1, daikin:0, thermoking:0 },
-    { year:2021, carrier:4, daikin:0, thermoking:0 },
+    { year:2025, carrier:3, daikin:0, thermoking:1 },
+    { year:2023, carrier:4, daikin:0, thermoking:0 },
+    { year:2021, carrier:5, daikin:0, thermoking:0 },
     { year:2020, carrier:2, daikin:0, thermoking:0 },
-  ], total:{ carrier:9, daikin:0, thermoking:1 } },
+  ], total:{ carrier:14, daikin:0, thermoking:1 } },
   HAL_LCH: { carrier:'HEUNG A', color:'heunga', rows:[
     { year:2025, carrier:5, daikin:0, thermoking:0 },
-    { year:2023, carrier:2, daikin:0, thermoking:0 },
-    { year:2021, carrier:4, daikin:0, thermoking:0 },
-    { year:2020, carrier:3, daikin:0, thermoking:1 },
-  ], total:{ carrier:14, daikin:0, thermoking:1 } },
+    { year:2023, carrier:1, daikin:0, thermoking:0 },
+    { year:2021, carrier:5, daikin:0, thermoking:0 },
+    { year:2020, carrier:5, daikin:0, thermoking:0 },
+  ], total:{ carrier:16, daikin:0, thermoking:0 } },
 };
 
 const STRINGS = {
   title: 'Container Stock Condition',
   subtitle: 'SINOKOR vs HEUNG A',
-  date: '1 Dec 2026',
+  date: '3 Dec 2026',
   bangkok: 'Bangkok',
   laemchabang: 'Laem Chabang',
   unitsOnHand: 'units on hand',
