@@ -42,6 +42,8 @@ Requires: openpyxl  (pip install openpyxl --break-system-packages)
 
 import argparse
 import datetime
+import json
+import os
 import re
 import sys
 
@@ -338,6 +340,23 @@ def patch_html(html_text, data_js, reefer_js, date_str=None):
     return html_text
 
 
+def save_history(html_path, date_str, summary):
+    """Record today's figures in series.json beside the dashboard; VOT Monitoring reads it for
+    its 'change since previous report' column."""
+    path = os.path.join(os.path.dirname(os.path.abspath(html_path)), "series.json")
+    series = {}
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            series = json.load(f)
+    series[date_str] = {
+        k: {"stock": b["stock"], "mt": b["mtReturn"], "bk1": b["bookThis"], "bk2": b["bookNext"],
+            "bal": b["balance"], "cond": b["condition"]}
+        for k, b in summary.items()
+    }
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(series, f)
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("sinokor_file", help="SINOKOR daily stock .xlsx (has a 'New Format' sheet)")
@@ -365,6 +384,7 @@ def main():
         print(f"Patched dashboard written to: {out_path}")
         if date_str:
             print(f"Report date set to: {date_str}")
+            save_history(out_path, date_str, summary)
     else:
         if date_str:
             print(f"// Report date detected: {date_str}\n")
