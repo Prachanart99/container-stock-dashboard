@@ -260,7 +260,7 @@
         <p id="t-subtitle">SINOKOR vs HEUNG&nbsp;A</p>
       </div>
       <div class="top-meta">
-        <span class="date mono" id="t-date">17 Dec 2026</span>
+        <span class="date mono" id="t-date">18 Dec 2026</span>
       </div>
     </header>
   </div>
@@ -302,29 +302,29 @@ const TYPES = ['22GP','42GP','45GP','22RE','45RE','22UT','42UT','22PC','42PC'];
 
 const DATA = {
   SNKO_BKK: { carrier:'SINOKOR', port:'BKK', color:'sinokor',
-    stock:[806,3,400,11,48,0,4,2,1],
-    mtReturn:[213,0,164,5,13,1,0,0,0],
-    bookThis:[279,0,136,5,18,0,1,0,0], bookNext:[558,0,275,1,22,0,0,0,0],
-    balance:[182,3,171,10,21,1,3,2,1],
-    condition:['Short','Normal','Short','Normal','Tight','Normal','Normal','Normal','Normal'] },
+    stock:[763,3,366,15,48,0,3,2,1],
+    mtReturn:[299,0,203,3,8,1,0,0,0],
+    bookThis:[776,0,351,1,38,0,1,0,0], bookNext:[60,0,63,1,1,0,0,0,0],
+    balance:[226,3,173,16,17,1,2,2,1],
+    condition:['Short','Normal','Short','Normal','Short','Normal','Normal','Normal','Normal'] },
   HAL_BKK: { carrier:'HEUNG A', port:'BKK', color:'heunga',
-    stock:[1192,5,1432,7,28,0,0,0,0],
-    mtReturn:[209,0,157,2,12,0,0,0,0],
-    bookThis:[212,0,237,5,25,0,0,0,0], bookNext:[316,2,235,7,26,0,0,0,0],
-    balance:[873,3,1117,-3,-11,0,0,0,0],
+    stock:[1147,5,1410,6,22,0,0,0,0],
+    mtReturn:[315,0,170,3,4,0,0,0,0],
+    bookThis:[476,2,434,8,22,0,0,0,0], bookNext:[80,0,28,5,15,0,0,0,0],
+    balance:[906,3,1118,-4,-11,0,0,0,0],
     condition:['Normal','Normal','Surplus','Short','Short','Short','Short','Short','Short'] },
   SNKO_LCH: { carrier:'SINOKOR', port:'LCH', color:'sinokor',
-    stock:[2061,2,1031,5,123,2,1,0,5],
-    mtReturn:[134,0,163,1,2,0,0,0,0],
-    bookThis:[213,1,165,1,27,0,0,0,0], bookNext:[392,1,431,2,26,0,1,0,0],
-    balance:[1590,0,598,3,72,2,0,0,5],
+    stock:[2069,2,1011,4,129,2,1,0,5],
+    mtReturn:[234,0,227,1,4,0,0,0,0],
+    bookThis:[651,2,600,2,49,0,1,0,0], bookNext:[216,0,70,0,13,0,0,0,0],
+    balance:[1436,0,568,3,71,2,0,0,5],
     condition:['Normal','Short','Tight','Short','Tight','Normal','Short','Short','Normal'] },
   HAL_LCH: { carrier:'HEUNG A', port:'LCH', color:'heunga',
-    stock:[1848,3,968,7,79,0,2,0,1],
-    mtReturn:[253,0,282,2,13,0,0,0,0],
-    bookThis:[231,2,208,5,36,0,1,0,0], bookNext:[226,0,185,4,30,0,0,0,0],
-    balance:[1644,1,857,0,26,0,1,0,1],
-    condition:['Normal','Tight','Normal','Short','Tight','Short','Normal','Short','Normal'] },
+    stock:[1829,3,955,7,78,0,2,0,1],
+    mtReturn:[263,0,267,2,24,0,0,3,0],
+    bookThis:[399,0,362,6,60,0,1,0,0], bookNext:[47,0,19,3,5,0,0,0,0],
+    balance:[1646,3,841,0,37,0,1,3,1],
+    condition:['Normal','Normal','Normal','Short','Tight','Short','Normal','Normal','Normal'] },
 };
 
 const COND_CLASS = { Normal:'good', Tight:'warn', Short:'crit', Surplus:'info' };
@@ -346,21 +346,21 @@ const REEFER = {
   ], total:{ carrier:49, daikin:0, thermoking:0 } },
   HAL_BKK: { carrier:'HEUNG A', color:'heunga', rows:[
     { year:2025, carrier:1, daikin:0, thermoking:1 },
-    { year:2021, carrier:5, daikin:0, thermoking:0 },
-    { year:2020, carrier:2, daikin:0, thermoking:0 },
-  ], total:{ carrier:8, daikin:0, thermoking:1 } },
+    { year:2021, carrier:2, daikin:0, thermoking:0 },
+    { year:2020, carrier:1, daikin:0, thermoking:0 },
+  ], total:{ carrier:4, daikin:0, thermoking:1 } },
   HAL_LCH: { carrier:'HEUNG A', color:'heunga', rows:[
-    { year:2025, carrier:14, daikin:0, thermoking:2 },
+    { year:2025, carrier:15, daikin:0, thermoking:1 },
     { year:2023, carrier:1, daikin:0, thermoking:0 },
     { year:2021, carrier:15, daikin:0, thermoking:0 },
-    { year:2020, carrier:10, daikin:0, thermoking:2 },
-  ], total:{ carrier:40, daikin:0, thermoking:4 } },
+    { year:2020, carrier:9, daikin:0, thermoking:2 },
+  ], total:{ carrier:40, daikin:0, thermoking:3 } },
 };
 
 const STRINGS = {
   title: 'Container Stock Condition',
   subtitle: 'SINOKOR vs HEUNG A',
-  date: '17 Dec 2026',
+  date: '18 Dec 2026',
   bangkok: 'Bangkok',
   laemchabang: 'Laem Chabang',
   unitsOnHand: 'units on hand',
