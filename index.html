@@ -260,7 +260,7 @@
         <p id="t-subtitle">SINOKOR vs HEUNG&nbsp;A</p>
       </div>
       <div class="top-meta">
-        <span class="date mono" id="t-date">22 Dec 2026</span>
+        <span class="date mono" id="t-date">23 Dec 2026</span>
       </div>
     </header>
   </div>
@@ -302,28 +302,28 @@ const TYPES = ['22GP','42GP','45GP','22RE','45RE','22UT','42UT','22PC','42PC'];
 
 const DATA = {
   SNKO_BKK: { carrier:'SINOKOR', port:'BKK', color:'sinokor',
-    stock:[634,3,427,18,63,1,2,2,1],
-    mtReturn:[356,0,242,8,11,0,0,0,0],
-    bookThis:[486,1,236,3,23,0,0,0,0], bookNext:[112,0,72,1,1,0,0,0,0],
-    balance:[392,2,361,22,50,1,2,2,1],
+    stock:[625,3,441,17,64,1,2,2,1],
+    mtReturn:[257,0,152,6,6,0,0,0,0],
+    bookThis:[386,1,204,2,13,0,0,0,0], bookNext:[147,0,64,1,1,0,0,0,0],
+    balance:[349,2,325,20,56,1,2,2,1],
     condition:['Short','Normal','Short','Normal','Tight','Normal','Normal','Normal','Normal'] },
   HAL_BKK: { carrier:'HEUNG A', port:'BKK', color:'heunga',
-    stock:[1110,5,1415,10,24,0,0,0,0],
-    mtReturn:[340,1,225,4,9,0,0,0,0],
-    bookThis:[352,2,367,7,25,0,3,0,0], bookNext:[38,0,117,7,2,0,0,0,0],
-    balance:[1060,4,1156,0,6,0,-3,0,0],
+    stock:[1110,5,1367,12,29,0,0,0,0],
+    mtReturn:[337,1,212,0,7,0,0,0,0],
+    bookThis:[290,2,193,7,28,0,3,0,0], bookNext:[47,0,42,5,2,0,0,0,0],
+    balance:[1110,4,1344,0,6,0,-3,0,0],
     condition:['Normal','Normal','Surplus','Short','Short','Short','Short','Short','Short'] },
   SNKO_LCH: { carrier:'SINOKOR', port:'LCH', color:'sinokor',
-    stock:[2243,1,1049,5,140,2,1,0,5],
-    mtReturn:[392,0,271,2,12,0,0,1,0],
-    bookThis:[382,0,365,1,26,0,1,1,1], bookNext:[211,0,89,1,14,0,0,0,0],
-    balance:[2042,1,866,5,112,2,0,0,4],
+    stock:[2157,1,999,5,139,2,1,0,5],
+    mtReturn:[304,0,226,0,3,0,0,0,0],
+    bookThis:[288,0,274,1,18,0,1,1,1], bookNext:[176,0,102,1,14,0,0,0,0],
+    balance:[1997,1,849,3,110,2,0,-1,4],
     condition:['Normal','Tight','Normal','Short','Normal','Normal','Short','Short','Normal'] },
   HAL_LCH: { carrier:'HEUNG A', port:'LCH', color:'heunga',
-    stock:[1816,3,877,4,76,0,1,4,4],
-    mtReturn:[132,0,156,0,19,0,0,0,2],
-    bookThis:[331,0,226,4,46,0,0,0,0], bookNext:[96,0,60,0,45,0,0,0,0],
-    balance:[1521,3,747,0,4,0,1,4,6],
+    stock:[1786,3,891,3,65,0,1,4,6],
+    mtReturn:[100,0,109,0,13,0,0,0,0],
+    bookThis:[240,0,182,3,30,0,0,0,0], bookNext:[119,0,76,0,37,0,0,0,0],
+    balance:[1527,3,742,0,11,0,1,4,6],
     condition:['Normal','Normal','Normal','Short','Short','Short','Normal','Normal','Normal'] },
 };
 
@@ -347,20 +347,21 @@ const REEFER = {
   HAL_BKK: { carrier:'HEUNG A', color:'heunga', rows:[
     { year:2025, carrier:1, daikin:0, thermoking:1 },
     { year:2023, carrier:1, daikin:0, thermoking:0 },
+    { year:2021, carrier:3, daikin:0, thermoking:0 },
     { year:2020, carrier:1, daikin:0, thermoking:0 },
-  ], total:{ carrier:3, daikin:0, thermoking:1 } },
+  ], total:{ carrier:6, daikin:0, thermoking:1 } },
   HAL_LCH: { carrier:'HEUNG A', color:'heunga', rows:[
     { year:2025, carrier:17, daikin:0, thermoking:0 },
     { year:2023, carrier:4, daikin:0, thermoking:0 },
-    { year:2021, carrier:15, daikin:0, thermoking:0 },
-    { year:2020, carrier:6, daikin:0, thermoking:2 },
-  ], total:{ carrier:42, daikin:0, thermoking:2 } },
+    { year:2021, carrier:12, daikin:0, thermoking:0 },
+    { year:2020, carrier:2, daikin:0, thermoking:1 },
+  ], total:{ carrier:35, daikin:0, thermoking:1 } },
 };
 
 const STRINGS = {
   title: 'Container Stock Condition',
   subtitle: 'SINOKOR vs HEUNG A',
-  date: '22 Dec 2026',
+  date: '23 Dec 2026',
   bangkok: 'Bangkok',
   laemchabang: 'Laem Chabang',
   unitsOnHand: 'units on hand',
