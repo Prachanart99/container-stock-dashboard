@@ -260,7 +260,7 @@
         <p id="t-subtitle">SINOKOR vs HEUNG&nbsp;A</p>
       </div>
       <div class="top-meta">
-        <span class="date mono" id="t-date">24 Dec 2026</span>
+        <span class="date mono" id="t-date">25 Dec 2026</span>
       </div>
     </header>
   </div>
@@ -302,29 +302,29 @@ const TYPES = ['22GP','42GP','45GP','22RE','45RE','22UT','42UT','22PC','42PC'];
 
 const DATA = {
   SNKO_BKK: { carrier:'SINOKOR', port:'BKK', color:'sinokor',
-    stock:[596,3,449,19,56,1,2,2,1],
-    mtReturn:[234,0,135,2,4,0,0,0,0],
-    bookThis:[324,1,153,2,12,0,0,0,0], bookNext:[145,0,57,3,1,0,0,0,0],
-    balance:[361,2,374,16,47,1,2,2,1],
-    condition:['Short','Normal','Short','Normal','Tight','Normal','Normal','Normal','Normal'] },
+    stock:[533,2,438,23,60,1,2,1,1],
+    mtReturn:[306,0,163,1,2,0,0,0,0],
+    bookThis:[259,0,136,4,11,0,0,0,0], bookNext:[613,1,213,6,36,0,0,0,0],
+    balance:[-33,1,252,14,15,1,2,1,1],
+    condition:['Short','Tight','Short','Normal','Short','Normal','Normal','Normal','Normal'] },
   HAL_BKK: { carrier:'HEUNG A', port:'BKK', color:'heunga',
-    stock:[1065,6,1361,9,36,0,0,0,0],
-    mtReturn:[271,0,161,4,6,0,0,0,0],
-    bookThis:[200,2,271,5,20,0,2,0,0], bookNext:[57,0,45,5,20,0,0,0,0],
-    balance:[1079,4,1206,3,2,0,-2,0,0],
+    stock:[1075,4,1340,11,36,0,0,0,0],
+    mtReturn:[323,0,210,3,9,0,0,0,0],
+    bookThis:[210,0,85,7,25,0,2,0,0], bookNext:[278,0,176,5,20,0,0,0,0],
+    balance:[910,4,1289,2,0,0,-2,0,0],
     condition:['Normal','Normal','Surplus','Short','Short','Short','Short','Short','Short'] },
   SNKO_LCH: { carrier:'SINOKOR', port:'LCH', color:'sinokor',
-    stock:[2110,1,957,5,142,2,0,0,5],
-    mtReturn:[238,0,168,0,4,0,0,0,0],
-    bookThis:[139,0,187,1,13,0,0,1,1], bookNext:[179,0,117,1,14,0,0,0,0],
-    balance:[2030,1,821,3,119,2,0,-1,4],
-    condition:['Normal','Tight','Normal','Short','Normal','Normal','Short','Short','Normal'] },
+    stock:[2108,1,903,4,141,2,0,0,4],
+    mtReturn:[236,0,201,1,9,0,0,0,0],
+    bookThis:[208,0,258,1,27,0,0,0,0], bookNext:[589,0,338,2,12,0,0,0,0],
+    balance:[1547,1,508,2,111,2,0,0,4],
+    condition:['Normal','Tight','Tight','Short','Normal','Normal','Short','Short','Normal'] },
   HAL_LCH: { carrier:'HEUNG A', port:'LCH', color:'heunga',
-    stock:[1758,3,895,4,62,0,1,4,8],
-    mtReturn:[170,0,137,0,24,1,0,0,0],
-    bookThis:[218,0,160,2,35,0,0,0,0], bookNext:[92,0,84,0,45,0,0,0,0],
-    balance:[1618,3,788,2,6,1,1,4,8],
-    condition:['Normal','Normal','Normal','Short','Short','Normal','Normal','Normal','Normal'] },
+    stock:[1722,3,891,6,65,0,1,4,8],
+    mtReturn:[182,0,129,0,17,1,0,0,0],
+    bookThis:[200,0,230,2,28,0,0,0,0], bookNext:[247,2,164,4,45,0,0,0,0],
+    balance:[1457,1,626,0,9,1,1,4,8],
+    condition:['Normal','Tight','Tight','Short','Short','Normal','Normal','Normal','Normal'] },
 };
 
 const COND_CLASS = { Normal:'good', Tight:'warn', Short:'crit', Surplus:'info' };
@@ -346,22 +346,21 @@ const REEFER = {
   ], total:{ carrier:49, daikin:0, thermoking:0 } },
   HAL_BKK: { carrier:'HEUNG A', color:'heunga', rows:[
     { year:2025, carrier:1, daikin:0, thermoking:1 },
-    { year:2023, carrier:1, daikin:0, thermoking:0 },
     { year:2021, carrier:4, daikin:0, thermoking:0 },
     { year:2020, carrier:2, daikin:0, thermoking:0 },
-  ], total:{ carrier:8, daikin:0, thermoking:1 } },
+  ], total:{ carrier:7, daikin:0, thermoking:1 } },
   HAL_LCH: { carrier:'HEUNG A', color:'heunga', rows:[
-    { year:2025, carrier:18, daikin:0, thermoking:0 },
+    { year:2025, carrier:17, daikin:0, thermoking:0 },
     { year:2023, carrier:3, daikin:0, thermoking:0 },
-    { year:2021, carrier:10, daikin:0, thermoking:0 },
-    { year:2020, carrier:2, daikin:0, thermoking:0 },
-  ], total:{ carrier:33, daikin:0, thermoking:0 } },
+    { year:2021, carrier:11, daikin:0, thermoking:0 },
+    { year:2020, carrier:3, daikin:0, thermoking:0 },
+  ], total:{ carrier:34, daikin:0, thermoking:0 } },
 };
 
 const STRINGS = {
   title: 'Container Stock Condition',
   subtitle: 'SINOKOR vs HEUNG A',
-  date: '24 Dec 2026',
+  date: '25 Dec 2026',
   bangkok: 'Bangkok',
   laemchabang: 'Laem Chabang',
   unitsOnHand: 'units on hand',
